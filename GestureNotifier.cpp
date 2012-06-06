@@ -346,9 +346,6 @@ void* NotifierQueue::dequeue(){
 
 void NotifierQueue::flush(){
     pthread_mutex_lock(&mQueueLock);
-    if(NULL != m_head)
-        return;
-
     while(NULL != m_head) {
         QNode* delNode = m_head;
         m_head = m_head->next;

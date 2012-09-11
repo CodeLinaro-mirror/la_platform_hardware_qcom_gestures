@@ -35,7 +35,7 @@
 #include <poll.h>
 #include <linux/videodev2.h>
 #include <linux/media.h>
-#include <linux/ion.h>
+#include <linux/msm_ion.h>
 #include <media/msm_gestures.h>
 extern "C" {
 #include "mm_sock.h"
